@@ -1,10 +1,10 @@
-# Política de privacidad: Informe de uso
+# Política de privacidad: Screen Time Report
 
 En vigor desde el 29 de diciembre de 2026.
 
 ## Resumen
 
-Informe de uso funciona sin acceso a internet. El desarrollador no recibe ningún dato tuyo. No hay cuentas, anuncios ni herramientas de rastreo.
+Screen Time Report funciona sin acceso a internet. El desarrollador no recibe ningún dato tuyo. No hay cuentas, anuncios ni herramientas de rastreo.
 
 ## Datos que lee la app
 
@@ -12,7 +12,7 @@ Historial de uso: las apps que abres, cuándo y durante cuánto tiempo, y las ve
 
 Apps instaladas: los nombres y los iconos de las apps del teléfono.
 
-Notificaciones, solo si activas el recuento: qué app envió cada una y cuándo llegó. El permiso de Android da acceso a la notificación completa, pero Informe de uso no lee ni guarda el título ni el texto.
+Notificaciones, solo si activas el recuento: qué app envió cada una y cuándo llegó. El permiso de Android da acceso a la notificación completa, pero Screen Time Report no lee ni guarda el título ni el texto.
 
 ## Para qué sirven los datos
 
@@ -24,7 +24,7 @@ Nadie, a menos que compartas o guardes un informe. Al compartirlo, los datos van
 
 ## Qué se guarda y durante cuánto tiempo
 
-Informe de uso no guarda una copia del historial de uso: lo lee de Android cada vez.
+Screen Time Report no guarda una copia del historial de uso: lo lee de Android cada vez.
 
 Los recuentos de notificaciones se quedan en el teléfono durante 30 días. Los más antiguos se borran cuando abres la app o cuando cuenta una notificación nueva.
 

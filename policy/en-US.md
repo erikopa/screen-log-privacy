@@ -1,10 +1,10 @@
-# Privacy policy: Usage Report
+# Privacy policy: Screen Time Report
 
 In effect since December 29, 2026.
 
 ## Summary
 
-Usage Report works without internet access. The developer does not receive any of your data. There are no accounts, ads or tracking tools.
+Screen Time Report works without internet access. The developer does not receive any of your data. There are no accounts, ads or tracking tools.
 
 ## Data the app reads
 
@@ -12,7 +12,7 @@ Usage history: the apps you open, when and for how long, and the times you unloc
 
 Installed apps: the names and icons of the apps on the phone.
 
-Notifications, only if you turn on the counting: which app sent each one and when it arrived. Android’s permission gives access to the whole notification, but Usage Report does not read or record its title or text.
+Notifications, only if you turn on the counting: which app sent each one and when it arrived. Android’s permission gives access to the whole notification, but Screen Time Report does not read or record its title or text.
 
 ## What the data is for
 
@@ -24,7 +24,7 @@ No one, unless you share or save a report. When you share it, the data goes to t
 
 ## What is stored and for how long
 
-Usage Report does not keep a copy of the usage history: it reads it from Android each time.
+Screen Time Report does not keep a copy of the usage history: it reads it from Android each time.
 
 Notification counts stay on the phone for 30 days. Older ones are deleted when you open the app or when it counts a new notification.
 

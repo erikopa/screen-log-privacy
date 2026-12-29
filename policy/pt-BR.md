@@ -1,10 +1,10 @@
-# Política de privacidade: Relatório de uso
+# Política de privacidade: Screen Time Report
 
 Em vigor desde 29 de dezembro de 2026.
 
 ## Resumo
 
-O Relatório de uso funciona sem acesso à internet. O desenvolvedor não recebe nenhum dado seu. Não há contas, anúncios nem ferramentas de rastreamento.
+O Screen Time Report funciona sem acesso à internet. O desenvolvedor não recebe nenhum dado seu. Não há contas, anúncios nem ferramentas de rastreamento.
 
 ## Dados que o app lê
 
@@ -12,7 +12,7 @@ Histórico de uso: os apps que você abre, quando e por quanto tempo, e as vezes
 
 Apps instalados: os nomes e os ícones dos apps do celular.
 
-Notificações, só se você ligar a contagem: qual app enviou cada uma e quando chegou. A permissão do Android dá acesso à notificação inteira, mas o Relatório de uso não lê nem grava título ou texto.
+Notificações, só se você ligar a contagem: qual app enviou cada uma e quando chegou. A permissão do Android dá acesso à notificação inteira, mas o Screen Time Report não lê nem grava título ou texto.
 
 ## Para que servem os dados
 
@@ -24,7 +24,7 @@ Ninguém, a não ser que você compartilhe ou salve um relatório. Ao compartilh
 
 ## O que fica guardado e por quanto tempo
 
-O Relatório de uso não guarda cópia do histórico de uso: ele o lê do Android a cada vez.
+O Screen Time Report não guarda cópia do histórico de uso: ele o lê do Android a cada vez.
 
 As contagens de notificações ficam no celular por 30 dias. As mais antigas são apagadas quando você abre o app ou quando ele conta uma nova notificação.
 
