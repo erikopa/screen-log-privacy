@@ -1,6 +1,6 @@
 # Política de privacidad: Screen Time Report
 
-En vigor desde el 29 de diciembre de 2026.
+En vigor desde el 30 de diciembre de 2026.
 
 ## Resumen
 
@@ -20,11 +20,13 @@ Los datos solo sirven para mostrar tu informe en la pantalla y crear los archivo
 
 ## Quién recibe los datos
 
-Nadie, a menos que compartas o guardes un informe. Al compartirlo, los datos van a la app que elijas, y se aplica su política de privacidad. El informe tiene los nombres de las apps que no ocultaste, con tiempo, aperturas y notificaciones, además de los desbloqueos y el tiempo por hora. Las apps ocultas aparecen solo sumadas, sin sus nombres.
+Nadie, a menos que compartas o guardes un informe. Al compartirlo, los datos van a la app que elijas, y se aplica su política de privacidad. El informe tiene los nombres de las apps que no ocultaste, con tiempo, aperturas y notificaciones, además de los desbloqueos y el tiempo por hora, o por día en el informe de un mes. Las apps ocultas aparecen solo sumadas, sin sus nombres.
 
 ## Qué se guarda y durante cuánto tiempo
 
-Screen Time Report no guarda una copia del historial de uso: lo lee de Android cada vez.
+Screen Time Report lee el historial de uso de Android cada vez y no guarda una copia, a menos que actives el resumen del mes.
+
+Resumen del mes, solo si lo activas: los totales de cada día se quedan en el teléfono, con el tiempo, las aperturas y las notificaciones de cada app, incluidas las ocultas, y los desbloqueos. La hora de cada uso no se guarda. La app guarda el mes actual y los 12 anteriores. Los días más antiguos se borran cuando abres la app.
 
 Los recuentos de notificaciones se quedan en el teléfono durante 30 días. Los más antiguos se borran cuando abres la app o cuando cuenta una notificación nueva.
 
@@ -34,7 +36,7 @@ La copia temporal de un informe compartido se queda hasta la próxima vez que co
 
 ## Cómo borrar los datos
 
-En la app, abre Ajustes > Borrar datos para borrar los recuentos de notificaciones y las copias temporales. Al desinstalar la app se borra todo lo que guarda. Los archivos que guardaste o compartiste se deben borrar donde estén.
+En la app, abre Ajustes > Borrar datos para borrar los recuentos de notificaciones, el resumen del mes y las copias temporales. También puedes borrar solo el resumen del mes, desactivándolo en Ajustes. Al desinstalar la app se borra todo lo que guarda. Los archivos que guardaste o compartiste se deben borrar donde estén.
 
 ## Cómo retirar el acceso
 

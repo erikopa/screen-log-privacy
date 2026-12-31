@@ -1,6 +1,6 @@
 # Política de privacidade: Screen Time Report
 
-Em vigor desde 29 de dezembro de 2026.
+Em vigor desde 30 de dezembro de 2026.
 
 ## Resumo
 
@@ -20,11 +20,13 @@ Os dados servem só para mostrar o seu relatório na tela e criar os arquivos qu
 
 ## Quem recebe os dados
 
-Ninguém, a não ser que você compartilhe ou salve um relatório. Ao compartilhar, os dados vão para o app que você escolher, e vale a política de privacidade dele. O relatório tem os nomes dos apps que você não ocultou, com tempo, aberturas e notificações, além dos desbloqueios e do tempo por hora. Os apps ocultos aparecem só somados, sem os nomes.
+Ninguém, a não ser que você compartilhe ou salve um relatório. Ao compartilhar, os dados vão para o app que você escolher, e vale a política de privacidade dele. O relatório tem os nomes dos apps que você não ocultou, com tempo, aberturas e notificações, além dos desbloqueios e do tempo por hora, ou por dia no relatório de um mês. Os apps ocultos aparecem só somados, sem os nomes.
 
 ## O que fica guardado e por quanto tempo
 
-O Screen Time Report não guarda cópia do histórico de uso: ele o lê do Android a cada vez.
+O Screen Time Report lê o histórico de uso do Android a cada vez e não guarda cópia dele, a não ser que você ligue o resumo do mês.
+
+Resumo do mês, só se você ligar: os totais de cada dia ficam no celular, com tempo, aberturas e notificações de cada app, inclusive dos ocultos, e os desbloqueios. O horário de cada uso não é guardado. O app guarda o mês atual e os 12 anteriores. Os dias mais antigos são apagados quando você abre o app.
 
 As contagens de notificações ficam no celular por 30 dias. As mais antigas são apagadas quando você abre o app ou quando ele conta uma nova notificação.
 
@@ -34,7 +36,7 @@ A cópia temporária de um relatório compartilhado fica até o próximo compart
 
 ## Como apagar os dados
 
-No app, abra Ajustes > Apagar dados para apagar as contagens de notificações e as cópias temporárias. Desinstalar o app apaga tudo o que ele guarda. Os arquivos que você salvou ou compartilhou precisam ser apagados onde estiverem.
+No app, abra Ajustes > Apagar dados para apagar as contagens de notificações, o resumo do mês e as cópias temporárias. Você também pode apagar só o resumo do mês, desligando-o em Ajustes. Desinstalar o app apaga tudo o que ele guarda. Os arquivos que você salvou ou compartilhou precisam ser apagados onde estiverem.
 
 ## Como retirar o acesso
 
